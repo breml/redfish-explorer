@@ -8,7 +8,7 @@ require (
 	charm.land/lipgloss/v2 v2.1.2
 	github.com/atotto/clipboard v0.1.4
 	github.com/charmbracelet/x/ansi v0.12.4
-	github.com/stmcginnis/gofish v0.25.0
+	github.com/stmcginnis/gofish v0.29.0
 )
 
 require (
